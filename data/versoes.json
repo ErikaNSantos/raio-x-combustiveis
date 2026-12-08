@@ -22,7 +22,7 @@
   "2023": "6d4dd2dae1b8",
   "2024": "ac9f2f081a75",
   "2025": "8523bf46cd42",
-  "2026": "76f3b3cb11d6",
+  "2026": "74c621e5cfb0",
   "glp_2004": "44d4479a7e7c",
   "glp_2005": "50d6f8f1d067",
   "glp_2006": "ff322c5058ed",
@@ -45,7 +45,7 @@
   "glp_2023": "b62ee79e7b65",
   "glp_2024": "d5b3992e44d4",
   "glp_2025": "ac728b1fdbb4",
-  "glp_2026": "4a394da422d4"
+  "glp_2026": "9e2fe7a2d291"
  },
  "qualidade": {
   "2004-05": {
@@ -1344,7 +1344,7 @@
    "descartadas_faixa": 0
   },
   "2026-02": {
-   "linhas": 65020,
+   "linhas": 65014,
    "fora_escopo": 0,
    "descartadas_faixa": 0
   },
@@ -1385,6 +1385,11 @@
   },
   "2026-10": {
    "linhas": 71465,
+   "fora_escopo": 0,
+   "descartadas_faixa": 0
+  },
+  "2026-11": {
+   "linhas": 76457,
    "fora_escopo": 0,
    "descartadas_faixa": 0
   },
@@ -2730,6 +2735,11 @@
   },
   "glp|2026-10": {
    "linhas": 13773,
+   "fora_escopo": 0,
+   "descartadas_faixa": 0
+  },
+  "glp|2026-11": {
+   "linhas": 14541,
    "fora_escopo": 0,
    "descartadas_faixa": 0
   }
